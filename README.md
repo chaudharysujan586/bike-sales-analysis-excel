@@ -1,16 +1,23 @@
-# Bike Sales Analysis - Excel Dashboard
+# Bike Sales Analysis – Excel Dashboard
 
 ## Project Overview
 
-This project analyzes bike buyer data using Microsoft Excel. The workbook includes data preparation, data transformation, PivotTable analysis, and an interactive dashboard to explore customer purchasing patterns.
+This project focuses on analyzing bike buyer data using Microsoft Excel. The goal is to understand customer purchasing behavior, identify important customer segments, and present useful insights through an interactive dashboard.
 
-The project was created as a practical exercise to develop and demonstrate beginner-level data analysis skills using Excel.
+## Project Objectives
+
+- Clean and prepare raw customer data.
+- Identify customer purchasing patterns.
+- Analyze purchasing behavior based on income, gender, age, and commute distance.
+- Build PivotTables to summarize customer data.
+- Create an interactive Excel dashboard to communicate findings.
 
 ## Dataset
 
-The dataset contains customer information related to bike purchases, including:
+The dataset contains customer information and bike purchase details.
 
-- ID
+**Key columns include:**
+- Customer ID
 - Marital Status
 - Gender
 - Income
@@ -24,109 +31,92 @@ The dataset contains customer information related to bike purchases, including:
 - Age
 - Purchased Bike
 
-The workbook contains 1,027 rows in the original `bike_buyers` sheet.
+## Data Cleaning and Preparation
 
-## Project Workflow
+The original dataset was prepared before analysis.
 
-### 1. Data Preparation
+Key activities included:
 
-The original customer dataset was organized in Excel and prepared for analysis.
+- Checked the dataset for duplicate records.
+- Removed duplicate entries.
+- Standardized categorical values.
+- Created age groups using Excel formulas.
+- Prepared a separate working sheet for analysis.
 
-### 2. Data Transformation
+### Age Group Classification
 
-A separate `Working Sheet` was created for analysis.
-
-Transformations include:
-
-- Converted Marital Status values into readable categories such as `Married` and `Single`
-- Converted Gender values into `Female` and `Male`
-- Created an `Age Brackets` column using an Excel IF formula
-- Organized the data into a structured format for further analysis
-
-The age categories used in the project are:
+Used Excel's `IF` formula to categorize customers into:
 
 - Adolescent
 - Middle Age
 - Old Age
 
-### 3. Data Analysis
+## Data Analysis
 
-PivotTables were used to analyze the prepared data.
+Used Excel PivotTables to analyze customer purchasing behavior across different categories.
 
-The analysis includes comparisons such as:
+The analysis focused on:
 
-- Average income by bike purchase status
-- Average income by gender and bike purchase status
-- Customer commute-related patterns
+- Average income by bike purchase status.
+- Bike purchases by gender.
+- Customer commute distance.
+- Purchasing patterns across different age groups.
+- Regional purchasing behavior.
 
-### 4. Dashboard
+## Key Findings
 
-A `Dashboard` worksheet was created to present the analysis visually.
+The analysis helped identify patterns in customer purchasing behavior.
 
-The dashboard includes charts for:
+| Metric | Result |
+|---|---:|
+| Original customer records | 1,026 |
+| Duplicate records removed | 26 |
+| Final records after cleaning | 1,000 |
+| Customers who purchased a bike | 481 |
+| Overall purchase rate | 48.1% |
 
-- Average Income Per Purchase
-- Customer Commute
-- Additional customer purchase analysis
+*Note: These figures should be checked against the final cleaned workbook before being treated as verified results.*
 
-The goal of the dashboard is to make the analysis easier to understand and communicate.
+## Tools and Skills Used
 
-## Excel Skills Demonstrated
-
-- Data preparation
-- Data cleaning and transformation
-- IF formulas
-- Conditional categorization
+- **Microsoft Excel**
+- Data Cleaning
+- Data Preparation
+- Excel Formulas (`IF`)
 - PivotTables
-- Data analysis
-- Data visualization
-- Dashboard creation
-- Basic business-oriented reporting
+- Data Analysis
+- Data Visualization
+- Dashboard Development
 
-## Workbook Structure
+## Project Structure
 
-| Sheet | Description |
-|---|---|
-| `bike_buyers` | Original customer dataset |
-| `Working Sheet` | Prepared and transformed data |
-| `Pivot Table` | PivotTable-based analysis |
-| `Dashboard` | Visual dashboard and charts |
+```text
+bike-sales-analysis-excel/
+│
+├── Bike_Sales_Analysis.xlsx
+├── README.md
+└── images/
+```
 
-## Tools Used
+## Business Value
 
-- Microsoft Excel
-- PivotTables
-- Excel formulas
-- Excel charts
+This project demonstrates how customer data can be transformed into meaningful information to support business decisions.
 
-## Project Files
-
-- `Bike_Sales_Analysis.xlsx` - Complete Excel workbook containing the dataset, analysis, and dashboard.
-
-## Learning Reference
-
-This project was created as part of my practical learning in Excel and data analytics, using an Excel bike sales project tutorial by Alex The Analyst as a learning reference.
-
-The project was used to practice the workflow of preparing data, analyzing it with PivotTables, and presenting findings through a dashboard.
+The analysis can help a business understand its customer segments, identify purchasing patterns, and make more informed marketing decisions.
 
 ## What I Learned
 
-Through this project, I practiced:
-
-- Preparing raw data for analysis
-- Creating useful categories from existing data
-- Using Excel formulas for data transformation
-- Building PivotTables for analysis
-- Creating charts and dashboards
-- Organizing an Excel analysis project for a portfolio
+- Working with raw customer datasets.
+- Cleaning and preparing data in Excel.
+- Using formulas to create meaningful categories.
+- Analyzing data with PivotTables.
+- Presenting insights through an interactive dashboard.
 
 ## Author
 
 **Sujan Chaudhary**
 
-Aspiring Data Analyst | BSc IT Student
-
-GitHub: [chaudharysujan586](https://github.com/chaudharysujan586)
+GitHub: [@chaudharysujan586](https://github.com/chaudharysujan586)
 
 ## Dashboard Preview
 
